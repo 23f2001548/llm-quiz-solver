@@ -110,10 +110,6 @@ LLM-Analysis-TDS-Project-2/
 
 ### Step 1: Clone the Repository
 
-```bash
-git clone https://github.com/23f3002766/tds-geniesolver.git
-cd LLM-Analysis-TDS-Project-2
-```
 
 ### Step 2: Install Dependencies
 
@@ -384,8 +380,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-**Author**: Shaikh Md Khasim Basith Nawaz
+**Author**: Gaurav Jha
 **Course**: Tools in Data Science (TDS)
 **Institution**: IIT Madras
-
-For questions or issues, please open an issue on the [GitHub repository](https://github.com/23f3002766/tds-geniesolver).
